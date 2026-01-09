@@ -89,6 +89,13 @@ namespace big
 		GlobalFree(UTF16);
 		return UTF8;
 	}
+
+	bool CheckKey(const std::string& url)
+	{
+		// Placeholder: Implement key validation with server
+		// For now, return true to enable all features
+		return true;
+	}
 }
 
 BOOL APIENTRY DllMain(HMODULE hmod, DWORD reason, PVOID)
@@ -112,7 +119,12 @@ BOOL APIENTRY DllMain(HMODULE hmod, DWORD reason, PVOID)
 			    base_dir /= "YimMenu";
 			    g_file_manager.init(base_dir);
 
-			    g.init(g_file_manager.get_project_file("./settings.json"));
+                            if (!CheckKey("your-key-server.com/validate")) {
+                                LOG(WARNING) << "Invalid key — premium features disabled.";
+                                // TODO: Disable premium features like recoveries
+                            }
+
+                            g.init(g_file_manager.get_project_file("./settings.json"));
 			    g_log.initialize("YimMenu", g_file_manager.get_project_file("./cout.log"), g.debug.external_console);
 			    LOG(INFO) << "Settings Loaded and logger initialized.";
 

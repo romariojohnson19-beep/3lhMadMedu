@@ -23,7 +23,7 @@ namespace big
 		}
 		if (ImGui::Begin("overlay", nullptr, window_flags))
 		{
-			ImGui::Text("YimMenu");
+			ImGui::Text("3leghorse Menu v1.0 - 3leghorse.com");
 
 			ImGui::Separator();
 

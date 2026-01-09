@@ -935,11 +935,12 @@ namespace big
 
 		struct window
 		{
-			ImU32 background_color = 3696311571;
-			ImU32 text_color       = 4294967295;
-			ImU32 button_color     = 2947901213;
-			ImU32 frame_color      = 2942518340;
+			ImU32 background_color = 4280297905; // Black BG
+			ImU32 text_color       = 4278264839; // Gold text
+			ImU32 button_color     = 4278229452; // Gold buttons
+			ImU32 frame_color      = 4278229452; // Gold frames
 			float gui_scale        = 1.f;
+			float gui_opacity      = 1.f;
 
 			ImFont* font_title     = nullptr;
 			ImFont* font_sub_title = nullptr;
@@ -951,7 +952,7 @@ namespace big
 
 			struct ingame_overlay
 			{
-				bool opened                = true;
+				bool opened                = false;
 				bool show_with_menu_opened = false;
 
 				bool show_fps              = true;
@@ -998,7 +999,7 @@ namespace big
 				NLOHMANN_DEFINE_TYPE_INTRUSIVE(gui, format_money)
 			} gui{};
 
-			NLOHMANN_DEFINE_TYPE_INTRUSIVE(window, background_color, demo, text_color, button_color, frame_color, gui_scale, switched_view, ingame_overlay, vehicle_control, ingame_overlay_indicators, gui)
+			NLOHMANN_DEFINE_TYPE_INTRUSIVE(window, background_color, demo, text_color, button_color, frame_color, gui_scale, gui_opacity, switched_view, ingame_overlay, vehicle_control, ingame_overlay_indicators, gui)
 		} window{};
 
 		struct context_menu

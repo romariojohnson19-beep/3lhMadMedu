@@ -113,19 +113,21 @@ namespace big
 		static auto whiteBroken = ImVec4(0.792f, 0.784f, 0.827f, 1.f);
 
 		auto& style             = ImGui::GetStyle();
-		style.WindowPadding     = ImVec2(15, 15);
-		style.WindowRounding    = 10.f;
-		style.WindowBorderSize  = 0.f;
-		style.FramePadding      = ImVec2(5, 5);
-		style.FrameRounding     = 4.0f;
-		style.ItemSpacing       = ImVec2(12, 8);
-		style.ItemInnerSpacing  = ImVec2(8, 6);
-		style.IndentSpacing     = 25.0f;
-		style.ScrollbarSize     = 15.0f;
-		style.ScrollbarRounding = 9.0f;
-		style.GrabMinSize       = 5.0f;
-		style.GrabRounding      = 3.0f;
-		style.ChildRounding     = 4.0f;
+                style.WindowPadding     = ImVec2(20, 20);
+                style.WindowRounding    = 12.f;
+                style.WindowBorderSize  = 1.f;
+                style.FramePadding      = ImVec2(8, 8);
+                style.FrameRounding     = 6.0f;
+                style.ItemSpacing       = ImVec2(15, 10);
+                style.ItemInnerSpacing  = ImVec2(10, 8);
+                style.IndentSpacing     = 25.0f;
+                style.ScrollbarSize     = 18.0f;
+                style.ScrollbarRounding = 12.0f;
+                style.GrabMinSize       = 8.0f;
+                style.GrabRounding      = 4.0f;
+                style.ChildRounding     = 6.0f;
+                style.PopupRounding     = 8.0f;
+                style.TabRounding       = 6.0f;
 
 		auto& colors                          = style.Colors;
 		colors[ImGuiCol_Text]                 = ImGui::ColorConvertU32ToFloat4(g.window.text_color);

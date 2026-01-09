@@ -42,6 +42,7 @@ namespace big
 
 		static std::string path = file_path.make_preferred().string();
 		ctx->IO.IniFilename     = path.c_str();
+		ctx->IO.ConfigFlags     |= ImGuiConfigFlags_NavEnableGamepad;
 
 		ImGui_ImplDX11_Init(m_d3d_device, m_d3d_device_context);
 		ImGui_ImplWin32_Init(g_pointers->m_hwnd);

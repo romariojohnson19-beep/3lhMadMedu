@@ -14,6 +14,16 @@ namespace big
 			g_renderer.rescale(g.window.gui_scale);
 		}
 
+		components::sub_title("GUI_OPACITY"_T);
+		static auto gui_opacity = g.window.gui_opacity;
+		ImGui::SliderFloat("##gui-opacity", &gui_opacity, 0.1f, 1.0f, "%.2f");
+		if (ImGui::IsItemDeactivatedAfterEdit())
+		{
+			g.window.gui_opacity = gui_opacity;
+			// Apply opacity to ImGui style
+			ImGui::GetStyle().Alpha = gui_opacity;
+		}
+
 		components::sub_title("SETTINGS_UI_COLOR"_T);
 		static ImVec4 col_gui = ImGui::ColorConvertU32ToFloat4(g.window.background_color);
 		if (ImGui::ColorEdit4("SETTINGS_UI_COLOR_PICKER"_T.data(), (float*)&col_gui, ImGuiColorEditFlags_InputRGB | ImGuiColorEditFlags_NoSidePreview))
