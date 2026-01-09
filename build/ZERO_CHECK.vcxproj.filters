@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ASZIAM\3leghorse-injector\build\CMakeFiles\2f49884ea5bf615e1b3a449ddd4ee7a2\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{89E5CF3D-BCDD-3875-B175-25657B091D79}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
